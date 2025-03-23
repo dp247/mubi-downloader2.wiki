@@ -55,3 +55,7 @@ If you've opted for installers (MKVToolNix is only an installer) then the instal
 7. Click "New" and enter the path to the folder.
 8. Click "OK" to close all the windows.
 
+### pywidevine L3 folder
+> :warning: **Warning:** As stated before, if you have the pywidevine module installed, you will need to remove it to run this script. To do so, simply run `pip uninstall pywidevine`. To read more on this issue, you can check the pinned issue on [@CrymanChen's WKS-KEYS repo](https://github.com/CrymanChen/WKS-KEYS/issues/10).
+
+
