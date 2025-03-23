@@ -35,3 +35,23 @@ mubi-downloader2
 ├── README.md
 └── requirements.txt
 ```
+
+## Other things you need
+To run this script, you'll need a few additional things - some programs, a folder from another repo, and some files relating to Widevine devices.
+
+### Programs
+You'll need to download the following programs and add them to your system's `PATH` environment variable. The needed programs are:
+- [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE/releases) - handles the downloading of DASH/HLS/MSS streams
+- [shaka-packager](https://github.com/shaka-project/shaka-packager/releases) - required to decrypt the media files
+- [MKVToolNix](https://mkvtoolnix.download/downloads.html) - this includes `mkvmerge`, which merges the decrypted files into a single MKV file
+
+If you've opted for installers (MKVToolNix is only an installer) then the installers should automatically add the necessary binaries to your PATH itself. However, if you only have portable executables, these will need to be added manually. One suggestion is to create a utilities folder to keep the programs in and add this to your path like so:
+1. Create a new folder, such as `C:\utils`.
+2. Add the programs to this folder.
+3. Open the Start menu and search for "Environment Variables".
+4. Click "Edit the system environment variables".
+5. Click the "Environment Variables" button.
+6. Under "System variables", scroll down and find "Path", then click "Edit".
+7. Click "New" and enter the path to the folder.
+8. Click "OK" to close all the windows.
+
